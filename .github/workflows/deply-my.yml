@@ -1,4 +1,4 @@
-name: Deploy
+name: Deploy-my
 
 on:
   workflow_dispatch:
